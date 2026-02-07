@@ -1,0 +1,7 @@
+{
+    "pixel_to_meter_ratio": 0.1,
+    "annual_rainfall_mm": 1000,
+    "runoff_coefficient": 0.85,
+    "model_r2_score": 0.9843886197822701,
+    "model_rmse": 82455.54214718402
+}
